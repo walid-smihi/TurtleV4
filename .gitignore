@@ -1,0 +1,44 @@
+# Build directories
+build/
+*/build/
+src/build/
+
+# qmake / Qt generated files
+.qmake.stash
+*.stash
+Makefile
+Makefile.*
+qmake.stash
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+
+# Auto-generated dependency / temp files
+*.d
+*.tmp
+*.temp
+
+# IDE/editor files
+.idea/
+.vscode/
+*.user
+*.pro.user
+*.pro.user.*
+

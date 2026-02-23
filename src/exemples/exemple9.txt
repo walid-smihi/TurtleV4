@@ -1,0 +1,25 @@
+-- Exemple 9: cas invalides (doivent etre rejetes)
+
+avance fois -- il faut un nombre avant 'fois'
+recule avance -- une seule instruction par ligne
+recule 4+ -- expression arithmetique non correcte
+couleur #1010EG -- pas au format hexadecimale
+couleur 3 fois -- pas de 'fois' sur les couleurs
+tortues 5 fois -- pas de 'fois' sur le nombre de tortues
+avance 4 fois @4 fois -- pas de 'fois' apres le @
+si 4 : -- condition invalide
+  avance 3
+fin si
+
+avance 4 fois + 2 fois -- pas valide
+
+mur devant -- une condition n'a rien a faire ici
+
+avance 0xFF -- nombres en base 10 uniquement
+
+si mur devant : -- pas de fin si
+  avance
+
+fonction foo : -- une fonction n'a rien a faire ici
+  avance
+fin fonction

@@ -1,0 +1,7 @@
+fonction main :
+    jardin '../fields/jardin1.txt'
+    tortues 1
+    avance 2
+    dessiner
+    avance 1
+fin fonction

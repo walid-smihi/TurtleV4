@@ -1,0 +1,23 @@
+-- Test conditions + ciblage @n (jardin2)
+fonction main :
+  tortues 2 @2
+
+  -- condition avec @n (ciblée)
+  si mur devant @1 :
+    recule @1
+  sinon :
+    avance @1
+  fin si
+
+  si pas de mur devant @2 :
+    tourne à gauche @2
+  sinon :
+    avance @2
+  fin si
+
+  -- condition sans @n : toutes les tortues actives
+  si mur à gauche :
+    avance
+  fin si
+
+fin fonction

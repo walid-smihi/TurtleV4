@@ -1,0 +1,15 @@
+fonction main :
+    -- tests expressions arithmetiques
+    avance (3*3+1)/5 fois
+    recule 2+3*2
+    saute (10-4)/3 fois
+
+    -- tests rotation (a / a avec accent)
+    tourne a gauche
+    avance 2
+    tourne a droite 2 fois
+    avance (4/2)
+
+    -- expression negative (arrondie)
+    recule -(3/2)
+fin fonction

@@ -1,0 +1,25 @@
+fonction main :
+    -- test instructions ciblees @n + conditions ciblees
+    -- charger le jardin ici (ne pas le passer en ligne de commande pour eviter un double chargement)
+    jardin '../fields/jardin2.txt'
+    tortues 2
+
+    -- condition ciblee sur la tortue 2
+    si mur devant @2 :
+        avance
+        recule @1
+    fin si
+
+    -- condition ciblee sur la tortue 1
+    si pas de vide devant @1 :
+        avance
+    fin si
+
+    -- condition globale (toutes les tortues)
+    si mur a gauche :
+        avance
+    fin si
+
+    avance @2
+    tourne a droite @1
+fin fonction
