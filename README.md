@@ -1,5 +1,12 @@
 # TurtleV4
 
+## Présentation du projet
+Projet réalisé dans le cadre des cours (UE de compilation).
+
+L'objectif de ce projet est de créer un interpréteur pour un langage permettant de déplacer une ou plusieurs tortues dans un jardin représenté par une grille. Les spécificités du langage sont détaillées dans : https://leria-info.univ-angers.fr/~fabien.garreau/enseignements/compilation/Projet_2025-2026/turtl.php
+
+Ce projet sert à travailler des notions de cours comme l'analyse lexicale et syntaxique, la construction d'un AST, l'exécution/interprétation d'instructions, et l'intégration avec une interface graphique.
+
 ## Compilation et exécution
 - Première compilation (build propre) :
   ```bash
@@ -163,3 +170,4 @@ Pour tester un cas précis : commenter/décommenter les lignes de `src/exemples/
 
 
 Projet réalisé par SMIHI Walid & TOUIJER Mohammed Amine
+
